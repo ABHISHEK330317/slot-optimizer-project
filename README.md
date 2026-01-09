@@ -34,7 +34,8 @@ It provides customer self-booking, real-time slot availability, staff and admin 
 
 - Date-range based booking reports
 - Booking summary and history
-- 
+- Generates a CSV File
+  
 ## Technology Stack
 
 ### Frontend:
